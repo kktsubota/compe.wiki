@@ -1,1 +1,2 @@
-Welcome to the compe wiki!
+Knapsack problem
+- O(NW): DP[N][W]
