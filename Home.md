@@ -1,2 +1,3 @@
-Knapsack problem
+Knapsack problem (v1, ..., vn, W)
 - O(NW): DP[N][W]
+- O(NV): DP[N][V], V = sum(vi)
